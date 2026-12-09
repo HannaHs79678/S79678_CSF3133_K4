@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>KampusFit Club Membership Page</title>
+        <link rel="stylesheet" href="lab7_ExerB.css">
+    </head>
+
+    <body>
+
+        <!-- Side Navigation -->
+        <nav class="sidebar">
+            <a href="#about">About</a>
+            <a href="#coach">Coach</a>
+            <a href="#join">Join</a>
+        </nav>
+
+        <!-- Banner Section -->
+        <header class="banner" id="home">
+            <img src="bannerB.jpg" alt="KampusFit fitness activities">
+
+            <div class="banner-text">
+                <h1>KampusFit Club</h1>
+                <p>Stay active, Stay Healthy!</p>
+            </div>
+        </header>
+
+        <!-- About Section -->
+        <section id="about" class="about">
+            <h2>About KampusFit</h2>
+
+            <p>
+                KampusFit Club is a student fitness club that encourages students to maintain a healthy and active lifestyle.
+                We provide various fitness activities to improve physical health, teamwork and confidence.
+            </p>
+
+            <p>
+                Join us and enjoy activities such as jogging, yoga, aerobics and strength training.
+            </p>
+        </section>
+
+        <!-- Coach Profile Section -->
+        <section id="coach" class="coach">
+            <h2>Meet Our Coach</h2>
+
+            <div class="profile-card">
+                <img src="coach.png" alt="Fitness Coach" class="profile-image">
+                <h3>Jul Aripin</h3>
+                <p class="title">Professional Fitness Coach</p>
+                <p>
+                    Jul is an experienced fitness coach who helps students achieve their fitness goals through
+                    exercise, motivation and healthy habits.
+                </p>
+
+                <!-- Social Media Links -->
+                <div class="social-links">
+                    <a href="https://www.instagram.com/zulariffin_fanpage/"
+                       target="_blank" rel="noopener noreferrer">Instagram</a>
+                </div>
+                <!-- Contact Button -->
+                <a href="mailto:coach@kampusfit.com" class="contact-btn">
+                    Contact
+                </a>
+
+            </div>
+        </section>
+
+        <!-- Join Section -->
+        <section id="join" class="join">
+            <div class="form-container">
+                <h2>Join KampusFit Club</h2>
+                <p>Complete the form below to become a member.</p>
+
+                <!-- Progress Bar -->
+                <div class="progress-container">
+                    <div class="progress-bar" id="progressBar"></div>
+                </div>
+
+                <p id="percentage">0%</p>
+                <p id="message"></p>
+
+                <!-- Registration Form -->
+                <form id="joinForm" novalidate>
+
+                    <!-- Name Field -->
+                    <label for="name">Full Name:</label>
+                    <input type="text" id="name" name="name"
+                           placeholder="Enter your name" required>
+                    <small class="error" id="nameError"></small>
+
+                    <!-- Email Field -->
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email"
+                           placeholder="Enter your e-mail" required>
+                    <small class="error" id="emailError"></small>
+
+                    <!-- Phone Number Field -->
+                    <label for="phone">Phone Number:</label>
+                    <input type="tel" id="phone" name="phone"
+                        placeholder="Enter your phone number"
+                        maxlength="11" required>
+                    <small class="error" id="phoneError"></small>
+
+                    <!-- Preferred Activity -->
+                    <label for="activity">Preferred Activity:</label>
+                    <select id="activity" name="activity" required>
+                        <option value="">Select an activity</option>
+                        <option value="Jogging">Jogging</option>
+                        <option value="Yoga">Yoga</option>
+                        <option value="Strength Training">Strength Training</option>
+                    </select>
+
+                    <small class="error" id="activityError"></small>
+
+                    <!-- Submit Button -->
+                    <button type="submit">Submit Registration</button>
+
+                </form>
+
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer>
+            <p>&copy;2026 KampusFit Club. All Rights Reserved.</p>
+        </footer>
+
+        <!-- External JavaScript -->
+        <script src="lab7_ExerB.js"></script>
+
+    </body>
+</html>
