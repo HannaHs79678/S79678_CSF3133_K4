@@ -1,6 +1,7 @@
 
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -17,12 +18,14 @@
     <!-- Google Fonts -->
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&family=Roboto:wght@400;700&display=swap"
         rel="stylesheet">
+
 </head>
 
 <body>
 
     <!-- Navigation Bar -->
     <nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+
         <div class="container">
 
             <a class="navbar-brand" href="#home">
@@ -37,6 +40,7 @@
                 aria-label="Toggle navigation">
 
                 <span class="navbar-toggler-icon"></span>
+
             </button>
 
             <div class="collapse navbar-collapse" id="menu">
@@ -64,10 +68,13 @@
 
                     Cart
                     <span class="badge bg-dark" id="cartCount">0</span>
+
                 </button>
 
             </div>
+
         </div>
+
     </nav>
 
 
@@ -103,6 +110,7 @@
                 </div>
 
             </div>
+
         </div>
 
     </header>
@@ -151,7 +159,9 @@
                                 </button>
 
                             </div>
+
                         </div>
+
                     </div>
 
 
@@ -184,7 +194,9 @@
                                 </button>
 
                             </div>
+
                         </div>
+
                     </div>
 
 
@@ -217,10 +229,13 @@
                                 </button>
 
                             </div>
+
                         </div>
+
                     </div>
 
                 </div>
+
             </div>
 
         </section>
@@ -235,7 +250,8 @@
 
                 <!-- Success Message -->
                 <div id="contactSuccess"
-                    class="alert alert-success d-none">
+                    class="alert alert-success d-none"
+                    role="status">
 
                     Your message has been submitted successfully!
 
@@ -307,8 +323,10 @@
 
 
     <!-- Shopping Cart Modal -->
-    <div class="modal fade" id="cartModal"
+    <div class="modal fade"
+        id="cartModal"
         tabindex="-1"
+        role="dialog"
         aria-labelledby="cartModalLabel"
         aria-hidden="true">
 
@@ -331,6 +349,7 @@
                 </div>
 
 
+                <!-- Modal Body -->
                 <div class="modal-body">
 
                     <ul id="cartItems" class="list-group mb-3">
@@ -349,6 +368,7 @@
                 </div>
 
 
+                <!-- Modal Footer -->
                 <div class="modal-footer">
 
                     <button type="button"
@@ -370,7 +390,9 @@
                 </div>
 
             </div>
+
         </div>
+
     </div>
 
 
@@ -396,10 +418,13 @@
             </div>
 
             <div class="toast-body" id="toastMessage">
+
                 Item added to cart!
+
             </div>
 
         </div>
+
     </div>
 
 
@@ -409,9 +434,11 @@
         <div class="container text-center">
 
             <p class="mb-0">
+
                 &copy;
                 <span id="year"></span>
                 TechZone Gadget Store
+
             </p>
 
         </div>
@@ -426,4 +453,5 @@
     <script src="store.js"></script>
 
 </body>
+
 </html>
